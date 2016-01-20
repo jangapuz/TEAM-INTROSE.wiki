@@ -47,8 +47,7 @@ public static void main(String[] args) {
 * Below the variables should be the get and set methods.  
 * The Constructor,if needed, should be below the get and set methods.
 * Other created methods should be below the get and set methods or below the Constructor, if there is any.
-* All classes should be one line break apart from each other.
-
+* All classes should be one line break apart from each other.  
 example:
 ```
 Public class MysteryClass {
@@ -86,8 +85,7 @@ Public class MysteryClass {
 * when using curly braces``{}``, the opening curly brace should be aligned to the code and the closing curly brace should be below the first element of the code.  
 * all indentations should be at least four(4) spaces (if auto-indention is not working).
 * one-liner comments in the code body should be seen beside the line of code, one space apart and with ``//`` symbol.
-* blocked comments in the code body should be seen on the next line or below the line of code, with ``/* .. */`` symbol.
-
+* blocked comments in the code body should be seen on the next line or below the line of code, with ``/* .. */`` symbol.  
 example:
 ```
 public class MyClass() {
