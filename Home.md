@@ -30,7 +30,7 @@ Welcome to the TEAM-INTROSE wiki!
 
 ##2.Methods
 
-* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. The closing curly brace ``}`` should be aligned to the first letter of the access modifiers.  
+* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. The closing curly brace ``}`` should be aligned to the first letter of the code line where the opening curly brace is placed.  
 * Elements inside the method should be indented once.  
 * There is no formal order of parameters.  
 example:
@@ -42,7 +42,7 @@ public static void main(String[] args) {
 
 ##3.Classes
 
-* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. the closing curly brace ``}`` should be aligned to the first element of the method. 
+* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. the closing curly brace ``}`` should be aligned to the first letter of the code line where the opening curly brace is placed.  
 * All variables should be on the first lines of the Class.  
 * Below the variables should be the get and set methods.  
 * The Constructor,if needed, should be below the get and set methods.
@@ -82,7 +82,7 @@ Public class MysteryClass {
 
 ##4.Miscellaneous
 
-* when using curly braces``{}``, the opening curly brace should be aligned to the code and the closing curly brace should be below the first element of the code.  
+* when using curly braces``{}``, the opening curly brace should be aligned to the code and the closing curly brace should be aligned to the first letter of the code line where the opening curly brace is placed.  
 * all indentations should be at least four(4) spaces (if auto-indention is not working).
 * one-liner comments in the code body should be seen beside the line of code, one space apart and with ``//`` symbol.
 * blocked comments in the code body should be seen on the next line or below the line of code, with ``/* .. */`` symbol.  
