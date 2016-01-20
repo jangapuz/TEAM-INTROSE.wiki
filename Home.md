@@ -20,7 +20,8 @@ Welcome to the TEAM-INTROSE wiki!
 
 * Methods & Functions are written in ``lowerCamelCase``.  
 * multi-worded names may be separated by the underscore character``_``.  
-* when using abbreviations, ``lowerCamelCase`` should still be applied.*
+* when using abbreviations, ``lowerCamelCase`` should still be applied.
+* must have verbs in their names that will specify the action of that particular method or function.
 
 #II.Formatting
 
