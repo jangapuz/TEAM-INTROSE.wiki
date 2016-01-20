@@ -48,6 +48,7 @@ public static void main(String[] args) {
 * The Constructor,if needed, should be below the get and set methods.
 * Other created methods should be below the get and set methods or below the Constructor, if there is any.
 * All classes should be one line break apart from each other.
+
 example:
 ```
 Public class MysteryClass {
@@ -86,6 +87,7 @@ Public class MysteryClass {
 * all indentations should be at least four(4) spaces (if auto-indention is not working).
 * one-liner comments in the code body should be seen beside the line of code, one space apart and with ``//`` symbol.
 * blocked comments in the code body should be seen on the next line or below the line of code, with ``/* .. */`` symbol.
+
 example:
 ```
 public class MyClass() {
