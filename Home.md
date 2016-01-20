@@ -5,21 +5,18 @@ Welcome to the TEAM-INTROSE wiki!
 ##1.Variables
 
 * Variables are written in ``lowerCamelCase``.  
-* multi-worded names may be separated by the underscore character ``_``.  
 * when using abbreviations, ``lowerCamelCase`` should still be applied.
 * when using a class as a variable, ``lowerCamelCase`` should still be applied.
 
 ##2.Classes & Arrays
 
 * Classes & Arrays are written in ``UpperCamelCase``.  
-* Multi-worded names may be separated by the underscore character``_``.  
 * When using abbreviations, ``UpperCamelCase`` should still be applied.
 * When the name of the class is only one word, add the word "Class" at the end of the name.
 
 ##3.Methods & Functions
 
-* Methods & Functions are written in ``lowerCamelCase``.  
-* multi-worded names may be separated by the underscore character``_``.  
+* Methods & Functions are written in ``lowerCamelCase``.    
 * when using abbreviations, ``lowerCamelCase`` should still be applied.
 * must have verbs in their names that will specify the action of that particular method or function.
 
