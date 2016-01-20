@@ -84,13 +84,14 @@ example:
 ```
 public class MyClass() {
   @Override public void method() {
-    if (condition()) {
-      try {
-        something();
-      } catch (ProblemException e) {
-        recover();
+     if (condition()) {
+        try {
+            something();
+        } 
+        catch (ProblemException e) {
+            recover();
         }
-    }
+     }
   }
 }
 ```
