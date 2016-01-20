@@ -16,12 +16,12 @@ Welcome to the TEAM-INTROSE wiki!
 
 ##3.Methods & Functions
 
-* Methods & Functions are written in ``lowerCamelCase``.    
+* Methods & Functions are written in ``lowerCamelCase``.  
 * when using abbreviations, ``lowerCamelCase`` should still be applied.
 * must have verbs in their names that will specify the action of that particular method or function.
 
-#II.Formatting
 
+#II.Formatting
 
 ##1.Attributes
 
@@ -30,23 +30,24 @@ Welcome to the TEAM-INTROSE wiki!
 
 ##2.Methods
 
-* The opening bracket ``{`` should be one space next to the last element of the method.the closing bracket ``}`` should be aligned to the first element of the method.  
+* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. The closing curly brace ``}`` should be aligned to the first letter of the access modifiers.  
 * Elements inside the method should be indented once.  
 * There is no formal order of parameters.  
 example:
 ```
 public static void main(String[] args) {
     System.out.println("Hello World!");
-    }
+}
 ```
 
 ##3.Classes
 
-* The opening bracket '{' should be one space next to the last element.The closing bracket '}' should be aligned to the first element.  
+* The opening curly brace ``{`` should be one space next to the last element of the method declaration, which is the group of parameters. the closing curly brace ``}`` should be aligned to the first element of the method. 
 * All variables should be on the first lines of the Class.  
 * Below the variables should be the get and set methods.  
-* Created methods should be below the get and set methods.  
 * The Constructor,if needed, should be below the get and set methods.
+* Other created methods should be below the get and set methods or below the Constructor, if there is any.
+* All classes should be one line break apart from each other.
 example:
 ```
 Public class MysteryClass {
@@ -55,43 +56,51 @@ Public class MysteryClass {
 
     public int getNumber() {
         return number;
-    {
+    }
+
     public void setNumber(int number) {
         this.number = number;
-    {
+    }
+
     public char getC() {
         return c;
-    {
+    }
+
     public char setC(char c) {
         this.c = c;
     }
 
-    public MysteryClass(){//constructor
+    public MysteryClass(){ //constructor
 
     }
 
     public void printHello() {
-      System.out.println("hello");
+        System.out.println("hello");
     }
 }
 ```
 
-##4.miscellaneous
+##4.Miscellaneous
 
-* when using braces``{}``, the opening bracket should be aligned to the code and the closing bracket should be below the first element of the code.  
-* all indentations should at least be four(4) spaces.
+* when using curly braces``{}``, the opening curly brace should be aligned to the code and the closing curly brace should be below the first element of the code.  
+* all indentations should be at least four(4) spaces (if auto-indention is not working).
+* one-liner comments in the code body should be seen beside the line of code, one space apart and with ``//`` symbol.
+* blocked comments in the code body should be seen on the next line or below the line of code, with ``/* .. */`` symbol.
 example:
 ```
 public class MyClass() {
   @Override public void method() {
-     if (condition()) {
-        try {
-            something();
-        } 
-        catch (ProblemException e) {
-            recover();
-        }
-     }
-  }
+       if (condition()) {
+           try {
+               something(); //this does something
+           } catch (ProblemException e) {
+               recover();
+               /* 
+                  this is
+                  for recovery
+               */
+             }
+       }
+   }
 }
 ```
