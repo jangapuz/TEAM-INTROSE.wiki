@@ -45,7 +45,7 @@ public static void main(String[] args) {
 
 ##3.Classes
 
-* The opening bracket('{') should be one space next to the last element.The closing bracket ('}') should be aligned to the first element.  
+* The opening bracket '{' should be one space next to the last element.The closing bracket '}' should be aligned to the first element.  
 * All variables should be on the first lines of the Class.  
 * Below the variables should be the get and set methods.  
 * Created methods should be below the get and set methods.  
