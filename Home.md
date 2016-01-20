@@ -14,7 +14,7 @@ Welcome to the TEAM-INTROSE wiki!
 * Classes & Arrays are written in ``UpperCamelCase``.  
 * Multi-worded names may be separated by the underscore character``_``.  
 * When using abbreviations, ``UpperCamelCase`` should still be applied.
-* When the name of the class is only one word, add the word Class at the end of the name.
+* When the name of the class is only one word, add the word "Class" at the end of the name.
 
 ##3.Methods & Functions
 
